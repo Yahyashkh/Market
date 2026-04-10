@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Mother of Pearl Store</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f8f8f8;
+}
+
+/* HEADER */
+header{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:24px;
+    letter-spacing:2px;
+}
+
+/* TRUST */
+.trust{
+    text-align:center;
+    padding:10px;
+    background:#fff;
+    font-size:14px;
+}
+
+/* MENU */
+#menuBtn{
+    position:fixed;
+    top:15px;
+    left:15px;
+    background:black;
+    color:white;
+    padding:10px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    z-index:1000;
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    top:0;
+    left:-260px;
+    width:250px;
+    height:100%;
+    background:#111;
+    padding-top:60px;
+    transition:0.3s;
+    z-index:999;
+}
+.sidebar a{
+    display:block;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    border-bottom:1px solid #333;
+}
+.sidebar a:hover{
+    background:#b8860b;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:25px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.content{
+    padding:15px;
+}
+
+.desc{
+    font-size:13px;
+    color:#555;
+}
+
+.price{
+    color:#b8860b;
+    font-weight:bold;
+    margin-top:5px;
+}
+
+.btn{
+    display:block;
+    text-align:center;
+    background:black;
+    color:white;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+    text-decoration:none;
+}
+.btn:hover{
+    background:#b8860b;
+}
+
+/* MORE SECTION */
+.more{
+    text-align:center;
+    padding:20px;
+}
+.more a{
+    display:inline-block;
+    margin:8px;
+    padding:10px 15px;
+    background:black;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+.more a:hover{
+    background:#b8860b;
+}
+
+/* ABOUT */
+.about{
+    text-align:center;
+    padding:35px;
+    background:white;
+}
+.about p{
+    max-width:700px;
+    margin:auto;
+    color:#555;
+    line-height:1.7;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    text-decoration:none;
+    z-index:9999;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+    color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>Luxury Mother of Pearl Collection</header>
+
+<div class="trust">⭐⭐⭐⭐⭐ Trusted Worldwide • Premium Handmade Collection</div>
+
+<div id="menuBtn" onclick="toggleMenu()">☰ Menu</div>
+
+<div class="sidebar" id="sidebar">
+    <a href="#products">🛍 Products</a>
+    <a href="#about">ℹ About Brand</a>
+    <a href="https://wa.me/963937362639">📞 Contact Us</a>
+    <a href="https://wa.me/963937362639">💬 Support</a>
+    <a href="#more">🔥 Bulk Discount</a>
+</div>
+
+<div class="products" id="products">
+
+<!-- 8 PRODUCTS -->
+<div class="product"><img src="img1.jpg"><div class="content"><h3>Luxury Piece 1</h3><p class="desc">Elegant handcrafted mother of pearl design with premium finishing.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img2.jpg"><div class="content"><h3>Luxury Piece 2</h3><p class="desc">Refined artistic craftsmanship with natural pearl shine.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img3.jpg"><div class="content"><h3>Luxury Piece 3</h3><p class="desc">Premium handmade creation with elegant detail.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img4.jpg"><div class="content"><h3>Luxury Piece 4</h3><p class="desc">Unique luxury artistic handcrafted piece.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img5.jpg"><div class="content"><h3>Luxury Piece 5</h3><p class="desc">Elegant design inspired by heritage craftsmanship.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img6.jpg"><div class="content"><h3>Luxury Piece 6</h3><p class="desc">Modern luxury blended with traditional art.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img7.jpg"><div class="content"><h3>Luxury Piece 7</h3><p class="desc">High-end decorative handcrafted creation.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+<div class="product"><img src="img8.jpg"><div class="content"><h3>Luxury Piece 8</h3><p class="desc">Exclusive elegant mother of pearl artwork.</p><div class="price">Price upon request</div><a class="btn" href="https://wa.me/963937362639">Order Now</a></div></div>
+
+</div>
+
+<div class="more" id="more">
+    <a href="https://wa.me/963937362639">📦 More Products</a>
+    <a href="https://wa.me/963937362639">💬 Contact Us</a>
+    <a href="https://wa.me/963937362639">🔥 Bulk Order Discount</a>
+</div>
+
+<div id="about" class="about">
+    <h2>About Our Brand</h2>
+    <p>
+        We specialize in handcrafted mother of pearl art pieces, combining traditional craftsmanship with modern luxury design.
+        Each piece is carefully created to reflect elegance, heritage, and timeless beauty. Worldwide shipping available.
+    </p>
+</div>
+
+<footer>
+Luxury Handmade • Worldwide Orders • Premium Craftsmanship
+</footer>
+
+<a class="whatsapp" href="https://wa.me/963937362639">💬</a>
+
+<script>
+function toggleMenu(){
+    var s = document.getElementById("sidebar");
+    s.style.left = (s.style.left === "0px") ? "-260px" : "0px";
+}
+</script>
+
+</body>
+</html>
